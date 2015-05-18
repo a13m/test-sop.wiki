@@ -1,6 +1,6 @@
 Welcome to the test-sop wiki!
 
-iThe Article Title
+The Article Title
 =================
 Author's Name <authors@email.address>
 v1.0, 2003-12
