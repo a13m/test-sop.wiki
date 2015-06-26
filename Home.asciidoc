@@ -1,3 +1,5 @@
+:toc:
+
 Welcome to the test-sop wiki!
 
 The Article Title
